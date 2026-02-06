@@ -1,6 +1,6 @@
-#Utilizar o GitHub Copilot como copiloto de IA transforma o processo de criação de novas funcionalidades (features) no seu projeto, acelerando desde a ideação até a implementação técnica e testes. Com recursos avançados no VS Code e no GitHub.com, a IA atua como um programador parceiro, analisando o contexto do seu repositório para sugerir código, refatorar e gerar documentação. 
+Utilizar o GitHub Copilot como copiloto de IA transforma o processo de criação de novas funcionalidades (features) no seu projeto, acelerando desde a ideação até a implementação técnica e testes. Com recursos avançados no VS Code e no GitHub.com, a IA atua como um programador parceiro, analisando o contexto do seu repositório para sugerir código, refatorar e gerar documentação. 
 
-#Formas de Usar o Copilot para Novas Features
+Formas de Usar o Copilot para Novas Features
 
 GitHub Copilot Chat (na IDE): Utilize Ctrl+I ou o painel de chat para pedir a criação de funcionalidades. Exemplo: "Crie uma nova rota de API em Node.js para deletar usuários e adicione a validação".
 
@@ -16,7 +16,7 @@ Agent Mode (Modo Agente): O Copilot pode trabalhar de forma autônoma no fundo p
 
 Comentários de Código (Ghost Text): Escreva comentários descritivos (ex: // Função para validar o email do usuário) e o Copilot sugerirá a implementação em tempo real. 
 
-#Fluxo de Trabalho: Criando uma Nova Feature
+Fluxo de Trabalho: Criando uma Nova Feature
 
 Planejamento e Prompting: Abra o Chat do Copilot e descreva a funcionalidade com contexto. Exemplo: "Com base no arquivo userController.js, crie um novo método para atualizar o perfil, validando se o usuário está autenticado.".
 
@@ -29,7 +29,7 @@ Testes: Use /tests no chat para criar testes unitários para a nova feature, gar
 Documentação: Solicite ao Copilot: "Escreva a documentação docstring para esta nova função." 
 
 
-#Dicas para Melhores Resultados
+Dicas para Melhores Resultados
 
 Dê Contexto: Abra arquivos relevantes na sua IDE para que o Copilot entenda o padrão de código, bibliotecas utilizadas e estruturas de dados.
 
